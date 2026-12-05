@@ -1,0 +1,24 @@
+clave,nombre,categoria
+P01,Cóctel de camarón,Entradas
+P02,Vuelve a la vida,Entradas
+P03,Caldo de mariscos,Entradas
+P04,Chilpachole de jaiba,Entradas
+P05,Huachinango a la veracruzana,Platos Fuertes
+P06,Mojarra frita,Platos Fuertes
+P07,Filete empanizado,Platos Fuertes
+P08,Camarones al mojo de ajo,Platos Fuertes
+P09,Pulpo a las brasas,Platos Fuertes
+P10,Arroz a la tumbada,Platos Fuertes
+P11,Parrillada mixta,Platos Fuertes
+P12,Filete relleno de mariscos,Platos Fuertes
+P13,Flan napolitano,Postres
+P14,Pay de limón,Postres
+P15,Arroz con leche,Postres
+P16,Coca-Cola 600 ml,Bebidas
+P17,Agua mineral 600 ml,Bebidas
+P18,Agua de horchata 1 L,Bebidas
+P19,Cerveza Corona 355 ml,Bebidas
+P20,Cerveza Modelo 355 ml,Bebidas
+P21,Michelada,Bebidas
+P22,Margarita,Bebidas
+P23,Piña colada,Bebidas

@@ -1,0 +1,24 @@
+clave,nombre,categoria_id,subcategoria_id,tipo_cocina,precio,costo,estatus
+P01,Cóctel de camarón,1,1,Mariscos,185.0,92.0,Activo
+P02,Vuelve a la vida,1,1,Mariscos,220.0,110.0,Activo
+P03,Caldo de mariscos,1,2,Mariscos,160.0,75.0,Activo
+P04,Chilpachole de jaiba,1,2,Mariscos,180.0,88.0,Activo
+P05,Huachinango a la veracruzana,2,3,Mariscos,320.0,145.0,Activo
+P06,Mojarra frita,2,3,Mariscos,240.0,105.0,Activo
+P07,Filete empanizado,2,3,Mariscos,260.0,120.0,Activo
+P08,Camarones al mojo de ajo,2,4,Mariscos,280.0,130.0,Activo
+P09,Pulpo a las brasas,2,4,Mariscos,340.0,165.0,Activo
+P10,Arroz a la tumbada,2,4,Mariscos,310.0,140.0,Activo
+P11,Parrillada mixta,2,5,Mariscos,450.0,210.0,Activo
+P12,Filete relleno de mariscos,2,5,Mariscos,380.0,175.0,Activo
+P13,Flan napolitano,3,6,Postres,65.0,25.0,Activo
+P14,Pay de limón,3,6,Postres,70.0,28.0,Activo
+P15,Arroz con leche,3,6,Postres,55.0,20.0,Activo
+P16,Coca-Cola 600 ml,4,7,Refrescos,35.0,18.0,Activo
+P17,Agua mineral 600 ml,4,7,Refrescos,30.0,15.0,Activo
+P18,Agua de horchata 1 L,4,7,Refrescos,45.0,20.0,Activo
+P19,Cerveza Corona 355 ml,4,8,Cervezas,55.0,32.0,Activo
+P20,Cerveza Modelo 355 ml,4,8,Cervezas,55.0,32.0,Activo
+P21,Michelada,4,9,Cocteles,75.0,30.0,Activo
+P22,Margarita,4,9,Cocteles,120.0,45.0,Activo
+P23,Piña colada,4,9,Cocteles,130.0,50.0,Activo
